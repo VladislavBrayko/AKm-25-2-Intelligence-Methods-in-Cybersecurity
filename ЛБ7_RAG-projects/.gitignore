@@ -1,0 +1,12 @@
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/
+data/chroma/
+data/chunks.jsonl
+baseline_before.txt
+baseline_after.txt
+session_before.txt
+session_after.txt
